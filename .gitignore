@@ -1,0 +1,12 @@
+# Node modules and lock files
+lambda-ts-project/node_modules/
+lambda-ts-project/package-lock.json
+# Node modules and lock file
+user-dashboard/node_modules/
+user-dashboard/package-lock.json
+
+# Optional: README inside dashboard
+user-dashboard/README.md
+
+# Ignore zip files
+*.zip
